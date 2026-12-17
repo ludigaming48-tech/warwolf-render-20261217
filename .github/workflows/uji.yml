@@ -1,5 +1,7 @@
 name: uji-warwolf
-on: workflow_dispatch
+on:
+  push:
+    branches: [main]
 jobs:
   uji:
     runs-on: ubuntu-latest

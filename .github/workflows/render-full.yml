@@ -1,5 +1,7 @@
 name: render-full-warwolf
-on: workflow_dispatch
+on:
+  push:
+    branches: [render]
 jobs:
   render:
     runs-on: ubuntu-latest
